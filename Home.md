@@ -1,0 +1,3 @@
+Welcome to the Arduino_DHTs_on_Interrupt_steroids-and-pin-detailer- wiki!
+
+Please let me know of your interest, otherwise I will leave the code in its current ugly state....
